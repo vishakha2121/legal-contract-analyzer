@@ -55,3 +55,4 @@ def extract_from_docx(docx_path: str) -> str:
     except Exception as e:
         logger.error(f"DOCX extraction failed: {e}")
         raise
+    
