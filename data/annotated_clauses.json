@@ -1,0 +1,28 @@
+{
+    "clauses": [
+        {
+            "clause_name": "Indemnification",
+            "clause_text": "Vendor shall indemnify Customer against all claims.",
+            "risk_level": "low",
+            "risk_reason": "Standard one-way indemnity"
+        },
+        {
+            "clause_name": "Limitation of Liability",
+            "clause_text": "Company's liability is limited to $100.",
+            "risk_level": "high",
+            "risk_reason": "Too low for commercial contract"
+        },
+        {
+            "clause_name": "Termination",
+            "clause_text": "Either party may terminate with 30 days notice.",
+            "risk_level": "low",
+            "risk_reason": "Balanced termination clause"
+        },
+        {
+            "clause_name": "Confidentiality",
+            "clause_text": "Recipient must protect confidential info for 5 years.",
+            "risk_level": "medium",
+            "risk_reason": "Reasonable time period"
+        }
+    ]
+}
